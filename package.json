@@ -1,0 +1,23 @@
+{
+  "name": "web3-presale-dapp-template",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Starter architecture template for a full-stack Web3 Token Presale DApp (Next.js, Wagmi, Viem, RainbowKit, Hardhat, Solidity).",
+  "workspaces": [
+    "contracts",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "npm --workspace=frontend run dev",
+    "build": "npm --workspace=frontend run build",
+    "lint": "npm --workspace=frontend run lint",
+    "typecheck": "npm --workspace=frontend run typecheck && npm --workspace=contracts run typecheck",
+    "contracts:compile": "npm --workspace=contracts run compile",
+    "contracts:test": "npm --workspace=contracts run test",
+    "contracts:node": "npm --workspace=contracts run node",
+    "contracts:deploy:local": "npm --workspace=contracts run deploy:local"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "@web3-presale/contracts",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Smart contracts workspace for the Web3 Presale DApp template",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "clean": "hardhat clean",
+    "typecheck": "tsc --noEmit",
+    "deploy:local": "hardhat run deploy/01_deploy_token.ts --network localhost && hardhat run deploy/02_deploy_presale.ts --network localhost",
+    "deploy:sepolia": "hardhat run deploy/01_deploy_token.ts --network sepolia && hardhat run deploy/02_deploy_presale.ts --network sepolia",
+    "export-abi": "hardhat run deploy/03_export_abi.ts"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@types/chai": "^4.3.11",
+    "@types/mocha": "^10.0.6",
+    "@types/node": "^20.11.0",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.10",
+    "typescript": "^5.4.5"
+  },
+  "dependencies": {
+    "@chainlink/contracts": "^1.2.0",
+    "@openzeppelin/contracts": "^5.0.2"
+  }
+}

@@ -33,3 +33,9 @@ See [ARCHITECTURE.md](./ARCHITECTURE.md) for the full file-by-file breakdown.
    ```bash
    npm run dev
    ```
+
+## CI & GitLab Mirroring
+
+- **CI (`.github/workflows/ci.yml`):** Runs `npm ci`, `npx hardhat compile`, and `npx hardhat test` in `contracts/` on pushes to `main` and on pull requests.
+- **GitLab Mirror (`.github/workflows/mirror-gitlab.yml`):** Mirrors `main` to `baf-web3/web3-presale-dapp-template` on GitLab whenever commits are pushed to `main` (requires the `GITLAB_TOKEN` repository/organization secret).
+
